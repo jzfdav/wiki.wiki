@@ -17,6 +17,9 @@ Check the top processes
 top
 ```
 
+Press `c` to show the full path to commands
+Press `Shift + p` to sort the processes by CPU utilization
+
 Check the kernel ring buffer
 ```
 dmesg -T
