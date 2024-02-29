@@ -43,7 +43,22 @@ The TypeScript compiler would immediately recognize the problem and help you fix
 While static typing is the most fundamental difference between JavaScript (JS) and TypeScript (TS), there are other key changes when moving from JS to TS:
 
 # 1. Classes and Interfaces:
+- **JS:** Doesn't have built-in classes or interfaces. Object-oriented programming is achieved through prototypes and inheritance.
+- **TS:** Introduces full-fledged classes and interfaces, similar to other object-oriented languages like Java or C++. This enables better code organization, encapsulation, and reusability.
 
-JS: Doesn't have built-in classes or interfaces. Object-oriented programming is achieved through prototypes and inheritance.
+# 2. Modules:
+- **JS:** Uses modules for code organization and scoping, but the module system can be complex and inconsistent across different browsers.
+- **TS:** Offers a more robust and standardized module system, allowing for cleaner code organization and easier dependency management.
 
-TS: Introduces full-fledged classes and interfaces, similar to other object-oriented languages like Java or C++. This enables better code organization, encapsulation, and reusability.
+# 3. Generics:
+- **JS:** Lacks generics, which are templates for functions and classes that can work with various data types.
+- **TS:** Supports generics, allowing you to write code that can work with different data types without sacrificing type safety. This promotes code reusability and reduces the need for type casting.
+
+# 4. Decorators:
+- **JS:** Introduced in later versions of JS, decorators are a syntactic feature that allows modifying the behavior of classes, properties, and methods.
+- **TS:** Fully supports decorators, offering more advanced use cases for code customization and metaprogramming.
+
+# 5. Advanced Type Features:
+- **TS:** Provides additional type features like unions, intersections, and mapped types that offer more granular control over data types and improve code expressiveness. However, these features can also add complexity and require a deeper understanding of TS.
+
+> Overall, TypeScript builds upon JavaScript by adding features that enhance code maintainability, readability, and type safety. While these changes require learning new syntax and concepts, the benefits often outweigh the initial learning curve, especially for larger projects.
